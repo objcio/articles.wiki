@@ -99,10 +99,7 @@ An em dash is so named because it takes up the same space as the lowercase lette
 
 Use an em dash to take the place of other punctuation that would somehow emphasize or explain an idea, interrupt the flow of the sentence while still being on topic, or indicate a shift in ideas/direction.
 
-Generally speaking, an em dash should not include any breaks, but this is optional if it improves readability by including breaks. As such, for objc.io, we choose to have a space between the dash on either end and the words surrounding it.
-
-> Example: The synchronous solutions discussed above are bespoke — you have to 
-     write lots of custom code for each app.
+Generally speaking, an em dash should not include any breaks, but this is optional if it improves readability by including breaks, so long as a consistent style is used throughout. 
 
 #### En Dash (–)
 
