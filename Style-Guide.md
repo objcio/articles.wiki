@@ -6,7 +6,7 @@ The general rule of indefinite articles that most people think of is that "a" is
 
 > Examples: an application, an email, an index
 
-However, it's important to pay attention to the sound of the word, because what the word sounds like -- and not how it's spelled -- is what determines the preceding article. If the first letter makes a consonant-like sound, then use "a." If the first letter makes a vowel-like sound, then use "an."
+However, it's important to pay attention to the sound of the word, because what the word sounds like—and not how it's spelled—is what determines the preceding article. If the first letter makes a consonant-like sound, then use "a." If the first letter makes a vowel-like sound, then use "an."
 
 > Examples: a unit, a user
 
@@ -93,7 +93,7 @@ However, be sure not to make up contractions. Words such as “there’re” (sh
 
 ### DASHES
 
-#### Em Dash (--) 
+#### Em Dash (—) 
 
 An em dash is so named because it takes up the same space as the lowercase letter m. 
 
@@ -117,7 +117,7 @@ When you make a footnote, generally speaking, the number should go after the pun
 
 > Example: Android market share is approaching 80 percent for smartphones,[^1] and the number of potential users that it can bring to a product can hardly be ignored.
 
-An exception to this is when you have a dash -- do not include a footnote after this. If you need a footnote in the sentence, then you should reword your sentence so that you can include a footnote where it is relevant.
+An exception to this is when you have a dash—do not include a footnote after this. If you need a footnote in the sentence, then you should reword your sentence so that you can include a footnote where it is relevant.
 
 Another exception is when a sentence appears completely in parentheses. When this happens, the footnote goes after the punctuation but before the parentheses, which follows normal punctuation rules. 
 
