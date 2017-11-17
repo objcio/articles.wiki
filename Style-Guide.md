@@ -1,4 +1,4 @@
-### A vs. AN
+### A VS. AN
 
 The general rule of indefinite articles that most people think of is that "a" is used before words beginning with consonants and "an" is used before words beginning with vowels.
 
@@ -13,26 +13,32 @@ However, it's important to pay attention to the sound of the word, because what 
 > Examples: an iCloud Core Data app, an NSMutableArray, an RSS reader
 
 
-### BRITISH SPELLING
+### ABBREVIATIONS
+Avoid using abbreviations whenever possible unless they are well-known (e.g., i.e., etc.).
 
-Don’t use it. There is a time and place for British English, but we use American English because it is the standard within this community.
 
-When in doubt, look up a word in a dictionary for the proper usage. 
+### ACRONYMS
+Designate acronyms by first spelling out the entire name and then placing the acronym immediately after in parentheses. On future references, refer to the acronym instead of the complete name unless it does not make sense. 
 
-Further reading: http://en.wikipedia.org/wiki/American_and_British_English_spelling_differences
+
+### AMERICAN SPELLING
+Use American spelling, not British. When in doubt, look up a word in a dictionary for the proper usage.
+http://en.wikipedia.org/wiki/American_and_British_English_spelling_differences 
+
+
+### AND
+Spell out “and” in lieu of &.
 
 
 ### COLONS
 
 #### Capitalization
 
-When using a colon in a normal sentence (i.e. not introducing something, as outlined below), do not capitalize the first word after the colon if the entire following thought is one sentence.
+When using a colon in a normal sentence (i.e. not introducing something, as outlined above), do not capitalize the first word after the colon unless it is either a proper noun or it begins a complete sentence.
 
-> Example: Using UIView or CAAnimation animations has two big problems when it comes to interactive animations: those animations separate what you see on the screen from what the actual spacial properties are on the layer, and they directly manipulate the spacial properties. 
+> Example: Using UIView or CAAnimation animations has two big problems when it comes to interactive animations: The animations separate what you see on the screen from what the actual spacial properties are on the layer, and they directly manipulate the spacial properties. 
 
-However, if the explanation after the colon consists of more than one sentence to explain what came before it, then the first word after the colon should be capitalized.
-
-> Example: The function recvfrom(2) expects two arguments: The first argument is the socket address sin_other, which is the socket we want to receive data from. The second argument is a pointer to a buffer, into which the data will be written.
+> Example: Using UIView or CAAnimation animations has two big problems when it comes to interactive animations: separating what you see on the screen from what the actual spacial properties are on the layer, and directly manipulating the spacial properties.
 
 
 #### Introductions
@@ -84,11 +90,14 @@ Note that when a term that functions like this before a noun is placed after the
 
 > Example: The changes made by the server were in memory.
 
+Be sure to avoid doing this with adverbs, aka words ending in “ly” (this is used in British English but not American English). 
+
 
 ### CONTRACTIONS
 
-Contractions should be used sparingly, but use your best judgement about what sounds correct. Sometimes a sentence reads better with two words joined together, but other times it reads best with the words spelled out. Go with what feels natural to you.
-However, be sure not to make up contractions. Words such as “there’re” (short for there are) and “here’re” (short for here are) do not exist. If you are uncertain of the contraction form, here is a helpful list: http://grammar.about.com/od/words/a/EnglishContractions.htm
+Use contractions when it makes sense and to improve readability (spelling everything out is often more formal and doesn't flow as well, but sometimes it's necessary for emphasis or wording to avoid the contraction). 
+
+Be sure not to make up contractions. Words such as “there’re” (short for there are) and “here’re” (short for here are) do not exist. If you are uncertain of the contraction form, here is a helpful list: http://grammar.about.com/od/words/a/EnglishContractions.htm
 
 
 ### DASHES
@@ -111,6 +120,14 @@ An en dash is so named because it takes up the same space as the lowercase lette
 En dashes are rarely used for this publication. An example would be for when you are designating a time period (e.g. between a span of given months or years) but it is generally not necessary. In most cases, such as joining words together, you will be using the hyphen (see Compound Adjectives for more on this).
 
 
+### DATES
+Format dates by listing the day, the month spelled out, and the year, e.g. 29 February 2016.
+
+
+### EXTRA WORDS/PHRASES
+Use your words sparingly. Be conscious of and eliminate unnecessary words and phrases that do not add to a sentence. “That” and “which is” are good examples of unnecessarily overused words.
+
+
 ### FOOTNOTES
 
 When you make a footnote, generally speaking, the number should go after the punctuation.
@@ -127,13 +144,25 @@ Another exception is when a sentence appears completely in parentheses. When thi
 
 ### GENDER EQUALITY
 
-When referring to a gendered pronoun that doesn’t reference a specific person, always use both male and female. While it may read less clunky using only one or the other, it’s important to be mindful of the programming/tech industry, and the fact that discrimination toward and harassment of women is prevalent. Changing your language to be inclusive is simply one way to work against this. 
+When referring to a pronoun that does not reference a specific person, use the “they/their/them” form instead of the gendered “he/his/him” or “she/hers/her,” or else reword it to be neutral. This is now acceptable in many major style guides, even in the singular form.
 
-Better yet, reword it to use neutral language.
 
-> Example: One of the things almost every app developer has to do in his or her life is import things from a web service into Core Data.
+### HEADINGS
+Use Chicago style for all headings, except with ####
 
-> Example: One of the things almost every app developer has to do in life is import things from a web service into Core Data.
+Capitalize: 
+	the first and last word
+	nouns, pronouns, adjectives, verbs, adverbs, and subordinate conjunctions
+
+Do not capitalize:
+	articles, coordinating conjunctions, and prepositions
+
+If you’re stuck, use this helpful tool:
+http://titlecapitalization.com   
+
+
+### HYPHEN
+Use a hyphen to connect words like compound adjectives. Note this is different than an em dash (—) or en dash (–).
 
 
 ### I.E. vs. E.G.
@@ -203,16 +232,23 @@ This is a list of words that are commonly written as two words when they are rea
 * on screen → onscreen
 * re use → reuse
 * straight forward → straightforward
+* trade-off → tradeoff
 
 
-### PUNCTUATION
+### PUNCTUATION PLACEMENT
+Punctuation should (in almost every case) go inside of quotation marks. Commas and periods always go inside quotation marks. Question marks vary based on the context (though it likely will not apply here). Exceptions are dashes and colons.
 
-To Do
+
+### QUOTATION MARKS
+Always use double quotes unless you’re using internal quotes, in which case you can use single quotes.
 
 
-### SEMICOLONS
+### SEMICOLON
+A semicolon is sometimes used as a super comma, but the most common instance is to connect two closely related but separate ideas. Use semicolons sparingly, and when you do, make sure the clauses on both sides of the semicolon are complete sentences; if one of them is a fragment, you are using the semicolon incorrectly.
 
-To Do
+
+### SYMBOLS
+Use ' for an apostrophe and " " for quotation marks. Do not use ` or `` or any other variation. 
 
 
 ### STYLIZATION
@@ -220,9 +256,8 @@ To Do
 To Do
 
 
-### TITLE CASE
-
-To Do
+### THAT VS. WHICH
+Use “that” for restrictive clauses and “which” for nonrestrictive clauses. Additionally, restrictive clauses do not require commas, while nonrestrictive clauses do.
 
 
 ### VERB VS. NOUN
@@ -234,3 +269,7 @@ Some words can be both verbs and nouns, but the way they appear changes based on
 > Example: She _backed up_ her data and saved the _backup_ to her portable drive. 
 
 Note that these are wordy examples that aren’t really the best sentence composition, but hopefully they illustrate the difference between how the same word can be used as a verb and as a noun.
+
+
+## -WARD/S
+When writing any word such as towards, forwards, afterwards, upwards, backwards, etc., drop the “s.” While the words essentially mean the same, American English dictates removing the “s,” making these words toward, forward, afterward, upward, backward, etc.
