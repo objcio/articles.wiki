@@ -27,7 +27,7 @@ http://en.wikipedia.org/wiki/American_and_British_English_spelling_differences
 
 
 ### AND
-Spell out “and” in lieu of &.
+Spell out “and” in lieu of &. You may use the ampersand if it is part of the stylized name of onscreen elements, document titles, etc.
 
 
 ### COLONS
